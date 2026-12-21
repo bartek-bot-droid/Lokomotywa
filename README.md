@@ -16,7 +16,8 @@ nagrania i nowy program, bez logowania. Dlatego **nigdy nie ma tu haseł**
 | Ścieżka | Co to jest | Czy lokomotywa to czyta |
 |---|---|---|
 | `budzik.cfg` | plan dnia, zapowiedzi, głośność, lista nagrań, wersja programu | **tak, co godzinę** (adres wpisany na stałe w programie, nie przenosić!) |
-| `kod_V4_BUDZIK.ino.bin` | skompilowany program, który obecnie działa na płytce (fw=11) | tak, gdy `fw=` w cfg jest wyższe niż wersja na płytce |
+| `kod_V6_BUDZIK.ino.bin` | skompilowany program v6 (fw=12), wskazany w `fwurl=` | tak, gdy `fw=` w cfg jest wyższe niż wersja na płytce |
+| `kod_V4_BUDZIK.ino.bin` | poprzedni program (fw=11), archiwalny (lokomotywa wgrywa tylko WYŻSZE fw, więc nie da się do niego wrócić samym cfg) | nie |
 | `data/*.mp3` | nagrania głosowe | tak, według linii `file=` w cfg |
 | `src/kod_V6_BUDZIK/kod_V6_BUDZIK.ino` | kod źródłowy najnowszej wersji (v6, fw=12) | nie, to dla ludzi |
 | `secrets.example.txt` | wzór pliku z hasłami, **bez wartości** | nie |
