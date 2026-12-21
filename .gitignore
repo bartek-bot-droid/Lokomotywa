@@ -1,0 +1,16 @@
+# Hasla — tylko na plytce, nigdy w publicznym repo
+secrets.txt
+**/secrets.txt
+
+# Pliki kompilacji Arduino IDE (merged.bin przez OTA zepsulby plytke)
+build/
+*.elf
+*.map
+*.merged.bin
+*.bootloader.bin
+*.partitions.bin
+
+# Systemowe
+Thumbs.db
+desktop.ini
+.DS_Store
